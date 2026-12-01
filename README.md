@@ -189,11 +189,11 @@ Attach AWS managed policies `SecurityAudit` and `ViewOnlyAccess` to your dedicat
 
 ## 🧪 Automated Testing
 
-Run the comprehensive test suite (unit tests, moto AWS mocks, and detection tests):
+From the repository root, run the backend unit tests for audit checks, risk scoring, and detection rules:
 
 ```bash
 cd backend
-pytest app/tests/ -v
+python -m pytest tests/test_checks_and_risk.py -v
 ```
 
 ---
@@ -203,7 +203,7 @@ pytest app/tests/ -v
 This repository is distributed under the **MIT License**.
 
 > **Ethical Cloud Security Notice:**  
-> This software is intended strictly for authorized security posture assessments, defensive auditing, and academic research. Do not execute scans against cloud environments without verified administrative authorization and ownership. All native AWS actions performed are read-only and free tier compliant.
+> This software is intended strictly for authorized security posture assessments, defensive auditing, and academic research. Do not execute scans against cloud environments without verified administrative authorization and ownership.
 
 ---
 
