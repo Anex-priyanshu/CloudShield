@@ -28,9 +28,6 @@ $$\text{Contextual Risk Score} = \text{Technical Severity (1–5)} \times \text{
 
 This ensures security engineers focus on high-exposure, business-critical misconfigurations (e.g., internet-facing S3 buckets or public databases) before lower-impact internal controls.
 
-> **Academic & Industry Accreditation:**  
-> Developed as part of the Cloud Security Internship at **Techmicra IT Solutions** in collaboration with **Indus University** (Author: **Priyanshu Patel**, B.Tech Cyber Security).
-
 ---
 
 ## 📑 Enterprise Security Assessment Report Previews
@@ -211,6 +208,5 @@ This repository is distributed under the **MIT License**.
 ---
 
 <p align="center">
-  <b>Developed by Priyanshu Patel</b><br/>
-  <i>Cloud Security Intern @ Techmicra IT Solutions · Indus University</i>
+  <b>Anex</b>
 </p>
